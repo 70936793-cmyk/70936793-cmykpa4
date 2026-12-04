@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INICIO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="estilos.css">
+    
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-cup-hot-fill text-danger me-1"></i> PASTELERIA JEWI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion" aria-controls="menuNavegacion" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Especialidades
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#favoritos"></a></li>
+                            <li><a class="dropdown-item" href="#favoritos"></a></li>
+                            <li><a class="dropdown-item" href="#favoritos"></a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar pastel ..." aria-label="Buscar">
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carrusel Principal (Carousel) -->
+    <div id="carruselInicio" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagenes/PASTEL PRINCIPAL.jpg" class="d-block w-100 img-fluid" alt="Preparación de café artesanal">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/PASTEL PRINCIPAL2.jpg" class="d-block w-100 img-fluid" alt="Granos de café seleccionados">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/PASTEL PRINCIPAL3.jpg" class="d-block w-100 img-fluid" alt="Ambiente acogedor de cafetería">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <!-- Contenido Principal -->
+    <main class="container my-5">
+
+        <!-- Título y Botones de Acción -->
+        <section class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase">Pasteleria Jewi</h1>
+            <p class="lead text-muted">Pasteles artesanales elaborados con frutas frescas e ingredientes naturales.</p>
+            <div class="d-flex justify-content-center gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-success">
+                    <i class="bi bi-chat-dots-fill me-1"></i> Escríbenos
+                </a>
+                <a href="nosotros.html" class="btn btn-outline-secondary">Conoce nuestra historia</a>
+            </div>
+        </section>
+
+        
+        <section class="row justify-content-center g-4 mb-5">
+            <div class="col-12 col-md-4">
+                <div class="border rounded p-4 text-center bg-white h-100 shadow-sm">
+                    <i class="bi bi-award-fill text-warning fs-1 mb-2 d-block"></i>
+                    <h5 class="fw-bold">Horneado</h5>
+                    <p class="text-muted small mb-0">Lotes pequeños para conservar frescura y dulzor natural.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="rounded p-4 bg-dark text-white h-100 shadow-sm">
+                    <span class="text-warning fw-bold text-uppercase small d-block mb-1">Promoción de temporada</span>
+                    <h4 class="fw-bold">Pasteles Personalizados</h4>
+                    <p class="small text-light mb-3">Disfruta del pastel que gustes.</p>
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Opciones de combo">
+                        <a href="contactos.html" class="btn btn-light fw-bold">Personal</a>
+                        <a href="contactos.html" class="btn btn-outline-light">Dúo</a>
+                        <a href="contactos.html" class="btn btn-outline-light">Familiar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+   
+        <section id="favoritos" class="pt-3">
+            <h2 class="text-center fw-bold text-uppercase mb-4">Favoritos de la Casa</h2>
+            <div class="row g-4">
+                
+                <div class="col-12 col-md-4">
+                    <div class="border rounded p-3 bg-white text-center h-100 shadow-sm">
+                        <img src="imagenes/Torta de chocolate.jpg" class="img-fluid rounded mb-3" alt="torta de chocolate">
+                        <h5 class="fw-bold text-uppercase">TORTA DE CHOCOLATE CON FRESAS</h5>
+                        <p class="text-muted small">Cacao y fresas.</p>
+                        <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
+                    </div>
+                </div>
+              
+                <div class="col-12 col-md-4">
+                    <div class="border rounded p-3 bg-white text-center h-100 shadow-sm">
+                        <img src="imagenes/pastel de blueberry.jpg" class="img-fluid rounded mb-3" alt="pastel de blueberry">
+                        <h5 class="fw-bold text-uppercase">TORTA DE BLUEBERRY</h5>
+                        <p class="text-muted small">Bizcocho clásico con arándanos frescos .</p>
+                        <a href="contactos.html" class="btn btn-outline-primary w-100">Pedir ahora</a>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-4">
+                    <div class="border rounded p-3 bg-white text-center h-100 shadow-sm">
+                        <img src="imagenes/pastel de fresas.jpg" class="img-fluid rounded mb-3" alt="pastel de fresas">
+                        <h5 class="fw-bold text-uppercase">TORTA DE FRESAS</h5>
+                        <p class="text-muted small">Fresas frecas.</p>
+                        <a href="nosotros.html" class="btn btn-info text-white w-100">Más información</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 small">
+                <i class="bi bi-cup-hot me-1"></i>Pasteleria Jewi — Todos los derechos reservados.
+            </p>
+            <div class="d-flex gap-2">
+                <a href="index.html" class="btn btn-outline-light btn-sm">Inicio</a>
+                <a href="nosotros.html" class="btn btn-outline-light btn-sm">Nosotros</a>
+                <a href="contactos.html" class="btn btn-outline-light btn-sm">Contactos</a>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+
+    
+</body>
+</html>
